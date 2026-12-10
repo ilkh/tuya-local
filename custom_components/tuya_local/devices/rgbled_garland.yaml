@@ -101,6 +101,61 @@ entities:
             value: BRG
           - dps_val: BGR
             value: BGR
+  - entity: select
+    name: Music genre
+    icon: "mdi:graphic-eq"
+    category: config
+    dps:
+      - id: 52
+        type: string
+        name: option
+        optional: true
+        mapping:
+          - dps_val: "AQEAA2QyAAAAZAAAZAB4ZADwZAA8ZAC0ZAEsZAAAAA=="
+            value: Rock
+            constraint: effect
+            conditions:
+              - value: Rock
+                dps_val: music
+                hidden: true
+          - dps_val: "AQEAAmQyAAAAZAAAUAB4UADwUAA8UAC0UAEsUAAAAA=="
+            value: Jazz
+            constraint: effect
+            conditions:
+              - value: Jazz
+                dps_val: music
+                hidden: true
+          - dps_val: "AQEAEmQyAAAAZAAAZAB4ZADwZAA8ZAC0ZAEsZAAAAA=="
+            value: Classic
+            constraint: effect
+            conditions:
+              - value: Classic
+                dps_val: music
+                hidden: true
+          - dps_val: "AQEBAmQyAQAAZAAAZAB4ZADwZAA8ZAC0ZAEsZAAAAA=="
+            value: Scroll
+            constraint: effect
+            conditions:
+              - value: Scroll
+                dps_val: music
+                hidden: true
+          - dps_val: "AQECAGQyAQAAZAAAZAB4ZADwZAA8ZAC0ZAEsZA=="
+            value: Energy
+            constraint: effect
+            conditions:
+              - value: Energy
+                dps_val: music
+                hidden: true
+          - dps_val: "AQEDEGQyAQAAZAAAZAB4ZADwZAA8ZAC0ZAEsZAAAAA=="
+            value: Spectrum
+            constraint: effect
+            conditions:
+              - value: Spectrum
+                dps_val: music
+                hidden: true
+      - id: 21
+        type: string
+        name: effect
   - entity: text
     name: Music
     category: config
